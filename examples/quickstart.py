@@ -10,7 +10,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-URL = "https://api.okdata.online/v1/tiktok/videos/search"
+URL = "https://api.okdata.online/v1/tiktok/search/videos"
 PARAMS = {"query": "ai agents"}
 
 
