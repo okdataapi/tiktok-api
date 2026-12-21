@@ -1,8 +1,8 @@
 # TikTok API: video search, comments, creators, hashtags, ads and transcripts
 
-**TikTok data API · TikTok video search · TikTok comments · TikTok creator profiles and followers · TikTok Ads Library and Creative Center · TikTok Shop · TikTok transcripts.**
+**TikTok data API · TikTok video search · TikTok comments · TikTok creator profiles · TikTok Ads Library and Creative Center · TikTok Shop · TikTok transcripts.**
 
-Examples for the [okdata](https://okdata.online/?src=gh-tiktok-api) TikTok API: 35 live endpoints behind one API key, pay per call from $0.0025. No TikTok login, no cookies and no browser, so there is no account to get blocked.
+Examples for the [okdata](https://okdata.online/?src=gh-tiktok-api) TikTok API: 34 live endpoints behind one API key, pay per call from $0.0025. No TikTok login, no cookies and no browser, so there is no account to get blocked.
 
 [Sign up free ($0.20 of trial credit)](https://okdata.online/signup/?src=gh-tiktok-api) · [All TikTok endpoints](https://okdata.online/apis/tiktok/?src=gh-tiktok-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-tiktok-api)
 
@@ -25,7 +25,6 @@ Examples for the [okdata](https://okdata.online/?src=gh-tiktok-api) TikTok API: 
 | [TikTok account videos](https://okdata.online/apis/tiktok/users/videos/list/?src=gh-tiktok-api) | The videos an account posted, by handle, 10 a page, newest or most popular first: caption, plays, likes, comments, shares, saves and time posted. Pinned videos are marked as such (ext.is_pinned). The list can also hold collabs another account posted with this one, as TikTok's profile shows them: their author is that other account (in nasa's list, a video by @whitehouse). To keep only the account's own videos, keep the items whose author.username is the handle you asked for. | $0.0025 a call | `GET /v1/tiktok/list/user_videos` |
 | [TikTok Creative Center top ad](https://okdata.online/apis/tiktok/creative_center/ads/get/?src=gh-tiktok-api) | One Top Ad of TikTok's Creative Center by its ID: the ad's video and cover, caption, brand, landing page, and under ext its likes, comments, shares, length, objective, industry and the countries it ran in. A showcase entry, without run dates. | $0.0025 a call | `GET /v1/tiktok/get/creative_center_ad` |
 | [TikTok Shop seller products](https://okdata.online/apis/tiktok/shop/sellers/products/list/?src=gh-tiktok-api) | The products a TikTok Shop seller in the United States has on sale, by the seller's ID, a page at a time (TikTok sets the size, often 10 to 20): title, current and original price, rating, number of reviews, units sold and image. | $0.0025 a call | `GET /v1/tiktok/list/shop_seller_products` |
-| [TikTok account followers](https://okdata.online/apis/tiktok/users/followers/list/?src=gh-tiktok-api) | The accounts following a TikTok account, newest followers first, 20 a page, by handle or account ID: handle, name, bio, avatar, followers, following, video count, likes received, and (under ext) the follower's country or region and language. | $0.0025 a call | `GET /v1/tiktok/list/user_followers` |
 | [TikTok hashtag videos](https://okdata.online/apis/tiktok/hashtags/videos/list/?src=gh-tiktok-api) | The videos under a hashtag, by its name, about 20 a page in TikTok's order: caption, author, plays, likes, comments, shares, saves, hashtags and time posted, with length, cover and music under ext. | $0.0035 a call | `GET /v1/tiktok/list/hashtag_videos` |
 | [TikTok account LIVE status](https://okdata.online/apis/tiktok/live/users/get/?src=gh-tiktok-api) | Whether a TikTok account is LIVE right now, by handle: the room ID, title, start time, people in the room now and people who have come in since it started, the cover and the host with followers. An account that is not live answers with status offline and its last room, where TikTok still shows it. | $0.0025 a call | `GET /v1/tiktok/live/users/get` |
 | [TikTok LIVE shopping bag](https://okdata.online/apis/tiktok/live/rooms/products/list/?src=gh-tiktok-api) | What a TikTok LIVE in the US is selling right now, by room ID and host ID (both in tiktok.live.users.get), 15 a page in the order of the room's shopping bag: title, price and list price, units sold, picture and the seller. | $0.0025 a call | `GET /v1/tiktok/live/rooms/products/list` |
@@ -116,7 +115,7 @@ Then ask in plain words, for example "TikTok video search: ai agents". The agent
 
 **TikTok 数据 API · TikTok 视频搜索 · TikTok 评论采集 · TikTok 达人数据 · TikTok 广告库 · TikTok 字幕。**
 
-okdata 的TikTok接口示例：35 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/tiktok/?src=gh-tiktok-api · 注册：https://okdata.online/zh/signup/?src=gh-tiktok-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-tiktok-api
+okdata 的TikTok接口示例：34 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/tiktok/?src=gh-tiktok-api · 注册：https://okdata.online/zh/signup/?src=gh-tiktok-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-tiktok-api
 
 ## License
 
