@@ -2,9 +2,9 @@
 
 **TikTok data API · TikTok video search · TikTok comments · TikTok creator profiles · TikTok Ads Library and Creative Center · TikTok Shop · TikTok transcripts.**
 
-Examples for the [okdata](https://okdata.online/?src=gh-tiktok-api) TikTok API: 55 live endpoints behind one API key, pay per call from $0.0025. No TikTok login, no cookies and no browser, so there is no account to get blocked.
+Examples for the [okdata](https://okdata.online/?src=gh-tiktok-api) TikTok API: 56 live endpoints behind one API key, pay per call from $0.0025. No TikTok login, no cookies and no browser, so there is no account to get blocked.
 
-[Sign up free ($0.20 of trial credit)](https://okdata.online/signup/?src=gh-tiktok-api) · [All TikTok endpoints](https://okdata.online/apis/tiktok/?src=gh-tiktok-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-tiktok-api)
+[Sign up free (new accounts usually get $0.20 of trial credit)](https://okdata.online/signup/?src=gh-tiktok-api) · [All TikTok endpoints](https://okdata.online/apis/tiktok/?src=gh-tiktok-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-tiktok-api)
 
 ## Endpoints
 
@@ -17,7 +17,7 @@ Examples for the [okdata](https://okdata.online/?src=gh-tiktok-api) TikTok API: 
 | [TikTok Ads Library search](https://okdata.online/apis/tiktok/ads/search/?src=gh-tiktok-api) | Search TikTok's public Ads Library (ads shown in Europe) by keyword or by advertiser name: advertiser, headline, videos and images, first and last day shown and the library's bracket of people reached. A transparency record of all ads, not the Creative Center's showcase. | $0.005 a call | `GET /v1/tiktok/search/ads` |
 | [TikTok Creative Center top ads](https://okdata.online/apis/tiktok/creative_center/ads/search/?src=gh-tiktok-api) | Search the Top Ads of TikTok's Creative Center by keyword: the ad's video, caption and brand, for one country over the last 7, 30 or 180 days. With view=full also likes, click-through rate, budget level, objective and industry. A showcase of ads that did well, without run dates. | $0.0025 a call | `GET /v1/tiktok/search/creative_center_ads` |
 | [TikTok Shop product search](https://okdata.online/apis/tiktok/shop/products/search/?src=gh-tiktok-api) | Search TikTok Shop products by keyword: title, current and original price, units sold, rating, number of reviews, image and shop. | $0.005 a call | `GET /v1/tiktok/search/shop_products` |
-| [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/?src=gh-tiktok-api) | One TikTok Shop product by ID or link: title, price and discount, units sold, rating, number of reviews, all images, and the shop with its rating and followers. | $0.0035 a call | `GET /v1/tiktok/get/shop_product` |
+| [TikTok Shop product detail](https://okdata.online/apis/tiktok/shop/products/get/?src=gh-tiktok-api) | One TikTok Shop product by ID or link: title, price and discount, units sold, rating, number of reviews, all images, and the shop with its rating and followers. | $0.005 a call | `GET /v1/tiktok/get/shop_product` |
 | [TikTok Shop product reviews](https://okdata.online/apis/tiktok/shop/products/reviews/list/?src=gh-tiktok-api) | Buyers' reviews of a TikTok Shop product: stars, text, the variant bought, photos and whether the purchase is verified. | $0.005 a call | `GET /v1/tiktok/list/shop_product_reviews` |
 | [TikTok video transcript](https://okdata.online/apis/tiktok/videos/transcript/get/?src=gh-tiktok-api) | What is said in a TikTok video, by ID or link: the whole text and timed segments, from the video's captions (TikTok's own, often auto-generated). lang picks the captions' language; a video without captions in it comes back not found and is charged like any lookup. | $0.0025 a call | `GET /v1/tiktok/get/video_transcript` |
 | [TikTok comment replies](https://okdata.online/apis/tiktok/comments/replies/list/?src=gh-tiktok-api) | The replies to a comment, by the comment's ID and its video's ID, 20 a page: text, replier, likes, time posted and which comment each one answers. A comment that does not exist reads like one without replies: an empty page, not a 404. | $0.0025 a call | `GET /v1/tiktok/list/comment_replies` |
@@ -65,6 +65,7 @@ Examples for the [okdata](https://okdata.online/?src=gh-tiktok-api) TikTok API: 
 | [TikTok Shop search suggestions](https://okdata.online/apis/tiktok/shop/suggestions/list/?src=gh-tiktok-api) | What TikTok Shop's search box suggests for a keyword in one shop country, in its order, often 20: the searches shoppers make that start from it. TikTok's own search box is tiktok.suggestions.list's. | $0.0025 a call | `GET /v1/tiktok/list/shop_search_suggestions` |
 | [TikTok top ad second by second](https://okdata.online/apis/tiktok/creative_center/ads/metrics/?src=gh-tiktok-api) | One TikTok Creative Center top ad, by the ID tiktok.creative_center.ads.search gives, as its detail page charts it second by second over the last 180 days: viewer retention (the default), click-through rate, conversion rate, clicks or conversions. ext.curve has a value from 0 to 1 for each second of the video (for retention, the share of viewers still watching), ext.highlights the seconds the chart marks, ext.duration_s the video's length and ext.percentile where the ad stands among top ads (0.99: ahead of 99%). The ad's caption, video and figures are tiktok.creative_center.ads.get's. | $0.0025 a call | `GET /v1/tiktok/metrics/creative_center_ad` |
 | [TikTok video comment keywords](https://okdata.online/apis/tiktok/videos/comment_keywords/list/?src=gh-tiktok-api) | The words and phrases TikTok picks out of a video's comments, by video ID, up to about 20, the most used first: heat is how many of the comments it read use each one. The comments themselves are not included; tiktok.videos.comments.list gives them. | $0.0025 a call | `GET /v1/tiktok/list/video_comment_keywords` |
+| [TikTok account followers by country](https://okdata.online/apis/tiktok/users/audience/get/?src=gh-tiktok-api) | Where a TikTok account's followers are, by country (ext.countries, most first): each country's name and two-letter code, how many of the followers counted are there and their share. Counted over a sample of the followers, not all of them. Counts only: no follower is named. | $0.12 a call | `GET /v1/tiktok/get/user_audience` |
 
 ## Quick start
 
@@ -124,7 +125,7 @@ Then ask in plain words, for example "TikTok video search: ai agents". The agent
 
 **Do I need a TikTok account?** No. The data is public content, fetched on the server; your own account is never involved.
 
-**How is it billed?** Each endpoint has its own price, listed above for one call; endpoints billed per item count what comes back. New keys come with $0.20 of trial credit; after that you pay per call, and there is no subscription. Pricing: https://okdata.online/pricing/?src=gh-tiktok-api · Billing details: https://okdata.online/docs/billing/?src=gh-tiktok-api
+**How is it billed?** Each endpoint has its own price, listed above for one call; endpoints billed per item count what comes back. New accounts usually come with $0.20 of trial credit; after that you pay per call, and there is no subscription. Pricing: https://okdata.online/pricing/?src=gh-tiktok-api · Billing details: https://okdata.online/docs/billing/?src=gh-tiktok-api
 
 **Why not TikTok's own APIs?** The Display API reads only the accounts that log in to your app, and the Research API is for approved academic and non-profit researchers. This returns what anyone can see on TikTok: search results, other creators' videos and profiles, comments, hashtags and ads.
 
@@ -136,7 +137,7 @@ Then ask in plain words, for example "TikTok video search: ai agents". The agent
 
 **TikTok 数据 API · TikTok 视频搜索 · TikTok 评论采集 · TikTok 达人数据 · TikTok 广告库 · TikTok 字幕。**
 
-okdata 的TikTok接口示例：55 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/tiktok/?src=gh-tiktok-api · 注册：https://okdata.online/zh/signup/?src=gh-tiktok-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-tiktok-api
+okdata 的TikTok接口示例：56 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/tiktok/?src=gh-tiktok-api · 注册：https://okdata.online/zh/signup/?src=gh-tiktok-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-tiktok-api
 
 ## License
 
